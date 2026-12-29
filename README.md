@@ -3,9 +3,9 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25735483.svg)](https://doi.org/10.5281/zenodo.25735483)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Which cells best predict a person's next sample: the person's own earlier cells, or those of other people?
+One number tells which cells best predict a person's next single-cell sample, the person's own earlier cells or those of other donors: *persistence*, the part of the differences between donors that is still there at the next sample. Above a break-even value the donor's own cells are the better source.
 
-This code compares both sources in nine public human data sets (432 donors, 1.6 million cells). It predicts the cells of new donors and of hidden sampling times from the donor's own cells, from the cells of other donors, and from both. It also calculates persistence, the part of the differences between donors that is still there at the next sample, and the break-even value above which the donor's own cells are the better source.
+This code calculates persistence and the break-even value, and tests them in nine public human data sets (432 donors, 1.6 million cells). It predicts the cells of new donors and of hidden sampling times from the donor's own cells, from the cells of other donors, and from both.
 
 The programs use the processor only; no graphics card is needed.
 
