@@ -52,7 +52,7 @@ def comparisons(t):
     for (d, task), g in t.groupby(['dataset', 'task']):
         ref = C.REF[task]; methods = [m for m in g.method.unique() if m != 'observed']
         for score in SCORES:
-            for a, b in dict.fromkeys([(m, ref) for m in methods if m != ref] + [(C.MAIN, m) for m in methods if m not in (C.MAIN, ref)] + ([(m, 'mixture') for m in methods if m in C.OWN or m.startswith('mixture with')] if task == 'donor' else [])):
+            for a, b in dict.fromkeys([(m, ref) for m in methods if m != ref] + [(C.MAIN, m) for m in methods if m not in (C.MAIN, ref)] + ([(m, 'mixture') for m in methods if m in C.OWN or m.startswith('mixture with')] + [(m, 'average shift') for m in C.TOOLS if m in methods] if task == 'donor' else [])):
                 if score != 'energy' and a != C.MAIN and not (score == 'wasserstein' and a in C.TOOLS): continue
                 r = compare(g, f'{d}.{task}.{score}.{a}/{b}', a, b, score)
                 if r is None: continue
