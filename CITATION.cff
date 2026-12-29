@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the archived software."
+type: software
+title: "Persistence of donor differences in single-cell time courses"
+abstract: "Compares two sources for predicting a person's next single-cell sample, the person's own earlier cells and the cells of other donors, and calculates which one is better."
+authors:
+  - family-names: Fu
+    given-names: Zeyu
+    orcid: "https://orcid.org/0009-0001-8329-0108"
+version: 1.0.0
+doi: 10.5281/zenodo.25735483
+date-released: 2026-12-29
+license: MIT
+repository-code: "https://github.com/PeterPonyu/persistence-of-donor-differences"
+keywords:
+  - single-cell RNA sequencing
+  - time course
+  - donor variation
+  - flow matching
+  - optimal transport
